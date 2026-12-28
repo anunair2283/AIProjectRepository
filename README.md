@@ -3,6 +3,4 @@ AI & Automation Engineering Portfolio
 Hands-on AI infrastructure, AIOps, and workflow automation projects built with Python, LLMs, and structured JSON guardrails.
 
 
-
-<img width="946" height="60" alt="image" src="https://github.com/user-attachments/assets/b5b0cc6b-310a-405f-aa44-ef81fd054f8b" />
-
+<img width="1160" height="60" alt="image" src="https://github.com/user-attachments/assets/87e5883b-d5b6-4e67-813b-560e82106ab2" />
