@@ -30,20 +30,22 @@ An AI-powered AIOps triage pipeline that ingests unstructured IT support tickets
 
    git clone https://github.com/<<your-username>>/ai-it-incident-triage-agent.git
     cd ai-it-incident-triage-agent
-3. Install dependencies:
+   
+2. Install dependencies:
 
    bash
 
 pip install -r requirements.txt
-5. Set your API key:
+
+3. Set your API key:
 
    bash
   
   export GEMINI_API_KEY="your_api_key_here"
-6. Launch the Streamlit dashboard:
+  
+4. Launch the Streamlit dashboard:
 
    bash
-  
   streamlit run app.py
 
 
