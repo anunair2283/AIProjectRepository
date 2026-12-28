@@ -29,7 +29,9 @@ An AI-powered AIOps triage pipeline that ingests unstructured IT support tickets
    bash
 
    git clone https://github.com/<<your-username>>/ai-it-incident-triage-agent.git
-    cd ai-it-incident-triage-agent
+
+
+   cd ai-it-incident-triage-agent
    
 2. Install dependencies:
 
@@ -46,7 +48,8 @@ pip install -r requirements.txt
 4. Launch the Streamlit dashboard:
 
    bash
-  streamlit run app.py
+
+streamlit run app.py
 
 
 📂 Repository Structure
