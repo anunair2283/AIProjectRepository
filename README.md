@@ -5,20 +5,14 @@ An AI-powered AIOps triage pipeline that ingests unstructured IT support tickets
 🏗️ System Architecture
 
 
+![System Architecture](Architecture.svg)
+
+
 🛠️ Technology Stack
 
 
-Component	Tool	Purpose
-Language & Orchestration
-	Python 3 + openai SDK	Manages LLM API calls, retry backoff logic, and routing rules
-Schema Validation
-	Pydantic	Enforces strict JSON structure and allowed enum values
-Interactive UI
-	Streamlit	Provides live single-ticket testing and batch CSV triage
-Data Processing
-	Pandas & JSON	Handles ticket ingestion and structured downstream payloads
-Development Environment
-	Google Colab	Cloud notebook execution and rapid prototyping
+<img width="741" height="166" alt="image" src="https://github.com/user-attachments/assets/c98f39b6-116f-4f67-b9ec-9960eb24566c" />
+
 
 
 ✨ Key Engineering Features
@@ -52,3 +46,10 @@ Use code with caution.
 • escalation_queue.json — Sample validated JSON output for P1/P2 human escalations.
 • auto_remediation.json — Sample validated JSON output for P3/P4 automated workflows.
 • requirements.txt — Python package dependencies.
+
+📸 Dashboard Preview
+
+![Dashboard_SingleTicket](dashboard_singleticket.png)
+
+![Dashboard_BatchTicket](Dashboard_batch.png)
+
